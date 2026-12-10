@@ -1,0 +1,8 @@
+.venv
+.git
+__pycache__
+private
+.env
+.env.*
+Night_Watch_Night_0.json
+tests

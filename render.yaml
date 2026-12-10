@@ -1,0 +1,9 @@
+# Render Blueprint; single instance, no automatic redeploys on push.
+services:
+  - type: web
+    name: nightwatch-bytecity
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeployTrigger: 'off'
